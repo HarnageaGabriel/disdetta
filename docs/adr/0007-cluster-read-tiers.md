@@ -1,4 +1,4 @@
-# 7. Cluster read tiers and Kubernetes client
+# ADR 0007: Cluster read tiers and Kubernetes client
 
 Status: accepted (2026-10-14)
 

@@ -71,4 +71,4 @@ What changed and why:
 - Kind tests moved out of the per-PR path.
 
 ## Decisions to record (ADR)
-0001 record decisions (done); 0002 diagnostics `DSD-` (done); 0003 severity model + attributes; 0004 catalog-as-data with mandatory sources and version ranges; 0005 no template rendering (done); 0006 non-fatal scan diagnostics (done); 0007 cluster read tiers and opt-in Secret access; 0008 plan inputs and unmapped-key policy.
+0001 record decisions (done); 0002 diagnostics `DSD-` (done); 0003 severity model + attributes (done); 0004 catalog-as-data with mandatory sources and version ranges (done); 0005 no template rendering (done); 0006 non-fatal scan diagnostics (done); 0007 cluster read tiers and opt-in Secret access (done); 0008 plan inputs and unmapped-key policy (done).
